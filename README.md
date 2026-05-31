@@ -57,13 +57,22 @@ For purposes of this Article:
 1. Congress may provide limited exceptions for matters requiring immediate action where constituent input is not practicable, provided such exceptions are narrowly defined and publicly justified.
 2. Emergency votes cast under this section must be submitted for retrospective constituent review within a defined period.
 
-### Section 8. Enforcement
+### Section 8. Presidential Elections
+
+1. The President and Vice President shall be elected by the people of the several States and the District constituting the seat of government, through a single national popular vote.
+2. The Electoral College is abolished. No elector, slate of electors, or state-level winner-take-all allocation shall determine or alter the election of the President or Vice President.
+3. Every ballot for President and Vice President shall permit each voter to rank candidates in order of preference.
+4. Presidential elections shall be tabulated through a ranked-choice voting method established by Congress. A voter's lower-ranked preference shall not be counted, transferred, or attributed unless all higher-ranked continuing preferences have been eliminated or cannot prevail under the lawful tabulation method.
+5. No ballot shall be treated as a vote for any candidate whom the voter did not rank.
+6. Congress and the States shall not administer presidential elections in a manner that gives legal effect to political party control over individual voter rankings, ballot access, tabulation, or the final determination of the national popular vote.
+
+### Section 9. Enforcement
 
 1. Congress shall have the power to enforce and implement this Article through appropriate legislation.
 2. No internal rule or proceeding of either House, including the power to determine the rules of its proceedings under Article I, Section 5, shall be construed to permit evasion of the duties established by this Article.
 3. Judicial review shall be available to ensure compliance with this Amendment.
 
-### Section 9. Effective Date
+### Section 10. Effective Date
 
 This Amendment shall take effect within two years of ratification, during which time Congress and the States shall establish the systems required for its execution.
 
