@@ -14,7 +14,7 @@ For purposes of this Article:
 2. **Individual** means a living human being.
 3. No corporation, artificial entity, algorithmic system, or non-human construct shall be considered an individual.
 4. **Binding Constituent Instruction** means the comprehensive, deliberative consensus of participating constituents, determined through a lawful and verifiable assessment mechanism that measures the nuanced will of the electorate rather than a stark, binary majority vote.
-5. **Legislative Action** includes all recorded votes on final passage, procedural motions, committee votes, Rules Committee determinations, and the signing of discharge petitions.
+5. **Legislative Action** includes the introduction, sponsorship, cosponsorship, or withdrawal of bills and amendments; all recorded votes on final passage; procedural motions; committee votes; Rules Committee determinations; and the signing of discharge petitions.
 
 ### Section 2. Duty to Represent the Constituent Will and Defeat Partisan Gatekeeping
 
@@ -42,22 +42,31 @@ For purposes of this Article:
 4. In the absence of a binding consensus result meeting the required thresholds, a Representative shall abstain from voting, ensuring that legislative action requires true alignment with the people.
 5. Any legislative measure that achieves an affirmative Binding Constituent Instruction across a majority of congressional districts or states shall automatically bypass committee gatekeeping and leadership dockets and be placed directly on the floor for debate and a final recorded vote.
 
-### Section 5. Prohibition of Non-Human Influence
+### Section 5. Public Origination and Legislative Text Provenance
+
+1. No bill, amendment, substitute, procedural resolution, or other measure shall be introduced, advanced, or treated as responsive to Binding Constituent Instruction unless its material authorship and drafting provenance are publicly disclosed.
+2. Each Representative or Senator who introduces, sponsors, cosponsors, or materially advances a measure shall certify whether the measure originated from constituents, congressional staff acting in public service, another public office, or an outside person or entity.
+3. Any substantial drafting contribution by a political party, political action committee, corporation, trade association, lobbyist, donor, contractor, nonprofit organization, or other outside person or entity shall be identified in a public and auditable record before the measure may receive mandatory docketing or final passage.
+4. No artificial entity, political party, political action committee, lobbyist, corporation, or special interest shall be attributed Binding Constituent Instruction, receive concealed preferential access to convert private legislative text into public law, or have its proposed text represented as the will of the people unless that text has been independently presented to, deliberated upon, and adopted by constituents through the mechanism established under this Article.
+5. Congress shall provide an accessible public process through which constituents may propose, compare, rank, amend, and comment upon legislative text before Binding Constituent Instruction is determined.
+6. Nothing in this section shall abridge the right of any individual or association to petition the government; it prohibits only concealed authorship, undisclosed preferential drafting control, and attribution of private or artificial-entity proposals to the people without lawful constituent adoption.
+
+### Section 6. Prohibition of Non-Human Influence
 
 1. No artificial entity, including corporations, partnerships, political action committees, automated systems, or artificial intelligence, shall directly or indirectly cast, influence, or be attributed voting authority under this Article.
 2. Any attempt to simulate, replicate, or falsify participation by individuals shall constitute a federal offense.
 
-### Section 6. Transparency and Accountability
+### Section 7. Transparency and Accountability
 
 1. All Binding Constituent Instructions and corresponding actions taken by Representatives shall be publicly recorded and easily accessible.
 2. Any Representative who knowingly executes a Legislative Action inconsistent with Binding Constituent Instruction, or fails to execute a required procedural maneuver to advance such instruction, shall be subject to immediate nullification of the action, removal from office through an expedited legal process, and disqualification from holding federal office for a period determined by Congress.
 
-### Section 7. Limitations and Exceptions
+### Section 8. Limitations and Exceptions
 
 1. Congress may provide limited exceptions for matters requiring immediate action where constituent input is not practicable, provided such exceptions are narrowly defined and publicly justified.
 2. Emergency votes cast under this section must be submitted for retrospective constituent review within a defined period.
 
-### Section 8. Presidential Elections
+### Section 9. Presidential Elections
 
 1. The President and Vice President shall be elected by the people of the several States and the District constituting the seat of government, through a single national popular vote.
 2. The Electoral College is abolished. No elector, slate of electors, or state-level winner-take-all allocation shall determine or alter the election of the President or Vice President.
@@ -66,13 +75,13 @@ For purposes of this Article:
 5. No ballot shall be treated as a vote for any candidate whom the voter did not rank.
 6. Congress and the States shall not administer presidential elections in a manner that gives legal effect to political party control over individual voter rankings, ballot access, tabulation, or the final determination of the national popular vote.
 
-### Section 9. Enforcement
+### Section 10. Enforcement
 
 1. Congress shall have the power to enforce and implement this Article through appropriate legislation.
 2. No internal rule or proceeding of either House, including the power to determine the rules of its proceedings under Article I, Section 5, shall be construed to permit evasion of the duties established by this Article.
 3. Judicial review shall be available to ensure compliance with this Amendment.
 
-### Section 10. Effective Date
+### Section 11. Effective Date
 
 This Amendment shall take effect within two years of ratification, during which time Congress and the States shall establish the systems required for its execution.
 
