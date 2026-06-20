@@ -1,0 +1,39 @@
+name: Amendment text suggestion
+description: Suggest specific wording for the amendment draft.
+title: "[Amendment Suggestion]: "
+labels: ["amendment text"]
+body:
+  - type: input
+    id: section
+    attributes:
+      label: Section
+      description: Which section should change?
+      placeholder: "Example: Section 6, Transparency and Accountability"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current language
+      description: Quote the language you want to change.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed language
+      description: Provide the exact replacement or addition.
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Rationale
+      description: Why is this better for democratic legitimacy, constitutional clarity, enforceability, or public understanding?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources or discussion
+      description: Link legal sources, historical sources, Substack discussion, or related issues.

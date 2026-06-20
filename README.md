@@ -1,77 +1,45 @@
-# The 28th Amendment
+# The True Democracy Amendment
 
-## Constituent-Directed Representation Amendment
+This repository hosts the public draft of a proposed constitutional amendment built around a simple thesis: a true democracy should make every person's voice important, visible, and capable of being heard.
 
-This repository contains a draft constitutional amendment designed to bind members of Congress to verified, deliberative constituent instruction on legislative action.
+The canonical public draft is maintained on the `main` branch in [AMENDMENT.md](AMENDMENT.md). The README is here to explain the project, help newcomers participate, and make the GitHub workflow less mysterious.
 
-## Amendment Text
+## Current Draft
 
-### Section 1. Definitions
+- [Read the amendment text](AMENDMENT.md)
+- [Read the project history and source note](HISTORY.md)
+- [Learn how to comment, suggest edits, or open a pull request](CONTRIBUTING.md)
+- [Review project governance](GOVERNANCE.md)
 
-For purposes of this Article:
+## Origin
 
-1. **Constituent** means any individual legally entitled to vote within a Representative's district or a Senator's state.
-2. **Individual** means a living human being.
-3. No corporation, artificial entity, algorithmic system, or non-human construct shall be considered an individual.
-4. **Binding Constituent Instruction** means the comprehensive, deliberative consensus of participating constituents, determined through a lawful and verifiable assessment mechanism that measures the nuanced will of the electorate rather than a stark, binary majority vote.
-5. **Legislative Action** includes all recorded votes on final passage, procedural motions, committee votes, Rules Committee determinations, and the signing of discharge petitions.
+This document began as a public True Democracy argument at [TrueDemocracy.substack.com](https://TrueDemocracy.substack.com). It has been moved into GitHub so readers can inspect the text, discuss the reasoning, propose revisions, and preserve the history of changes in the open.
 
-### Section 2. Duty to Represent the Constituent Will and Defeat Partisan Gatekeeping
+The long-term ideal is for amendment modifications to be mediated by The Agora Project. Until that code base is ready, GitHub issues and pull requests serve as the public feedback and revision path.
 
-1. Each Representative shall be legally bound to execute all Legislative Actions in strict accordance with Binding Constituent Instruction.
-2. A Representative shall have no discretionary authority to vote contrary to such instruction, except as explicitly provided in this Amendment.
-3. If Binding Constituent Instruction demands the consideration of a measure, Representatives shall be legally bound to execute all procedural maneuvers, including the signing of discharge petitions, necessary to force the measure to the floor. This duty supersedes any political party rule, caucus directive, or leadership mandate.
+## How To Participate
 
-### Section 3. Mechanism for Nuanced Constituent Instruction
+You do not need to be a programmer to help.
 
-1. Congress shall establish a secure, accessible, and verifiable system through which constituents may express binding preferences on all legislative matters subject to vote.
-2. To capture a more powerful and subtle expression of the people's will than a simple majority, the system shall:
-   1. Ensure one-person, one-vote integrity, limited to individuals as defined herein.
-   2. Require strong authentication sufficient to prove that each participant is a unique living human eligible to vote.
-   3. Prevent duplication, automation, delegation to non-human systems, or proxy voting not expressly authorized by law.
-   4. Protect voter identity while preserving anonymity in public records.
-   5. Provide sufficient time and structural mechanisms for informed, deliberative participation before each vote, allowing the public to filter and refine its demands in the permanent and aggregate interests of the community.
-   6. Incorporate methodologies for capturing ranked preferences. When legislative options, amendments, or competing bills are presented, the system shall allow constituents to rank the options in order of favor rather than forcing a single up-or-down vote.
-   7. Maintain a permanent and auditable record of outcomes.
+1. Read [AMENDMENT.md](AMENDMENT.md).
+2. If something is confusing, missing, risky, or especially strong, open a public comment using the Issues tab.
+3. If you know the exact language you want changed, open an amendment suggestion issue.
+4. If you are comfortable editing Markdown, fork the repository and open a pull request.
+5. If your feedback begins on Substack, link to the relevant GitHub issue or pull request so the public record stays connected.
 
-### Section 4. Determination of Binding Instruction and Mandatory Docketing
+Good feedback can be legal, historical, democratic, technical, plain-language, or civic. The most helpful comments explain the concern, quote the relevant section, and suggest a concrete improvement.
 
-1. Binding Constituent Instruction shall not be determined by a simple majority. It shall be determined by a ranked-choice consensus model that measures the greatest aggregate favorability among participating constituents.
-2. When constituents deliver a ranked set of options, the Representative shall be legally bound to support and advance those options in the exact order of constituency favor. If the most favored option fails to advance, the Representative must systematically advocate for the next most favored option.
-3. Congress shall establish minimum participation and consensus thresholds required for a directive to be binding, proportional to the constitutional or statutory weight of the legislation being considered.
-4. In the absence of a binding consensus result meeting the required thresholds, a Representative shall abstain from voting, ensuring that legislative action requires true alignment with the people.
-5. Any legislative measure that achieves an affirmative Binding Constituent Instruction across a majority of congressional districts or states shall automatically bypass committee gatekeeping and leadership dockets and be placed directly on the floor for debate and a final recorded vote.
+## GitHub Pages
 
-### Section 5. Prohibition of Non-Human Influence
+The `docs/` folder is prepared for a simple GitHub Pages site. If Pages is enabled for this repository, set the source to the `docs/` directory on the `main` branch.
 
-1. No artificial entity, including corporations, partnerships, political action committees, automated systems, or artificial intelligence, shall directly or indirectly cast, influence, or be attributed voting authority under this Article.
-2. Any attempt to simulate, replicate, or falsify participation by individuals shall constitute a federal offense.
+## Repository Workflow
 
-### Section 6. Transparency and Accountability
+- `main` is the canonical public draft.
+- Issues are for questions, comments, concerns, and suggested changes.
+- Pull requests are for concrete text edits.
+- Major revisions should explain the democratic principle, legal effect, and practical consequence of the proposed change.
 
-1. All Binding Constituent Instructions and corresponding actions taken by Representatives shall be publicly recorded and easily accessible.
-2. Any Representative who knowingly executes a Legislative Action inconsistent with Binding Constituent Instruction, or fails to execute a required procedural maneuver to advance such instruction, shall be subject to immediate nullification of the action, removal from office through an expedited legal process, and disqualification from holding federal office for a period determined by Congress.
+## Disclaimer
 
-### Section 7. Limitations and Exceptions
-
-1. Congress may provide limited exceptions for matters requiring immediate action where constituent input is not practicable, provided such exceptions are narrowly defined and publicly justified.
-2. Emergency votes cast under this section must be submitted for retrospective constituent review within a defined period.
-
-### Section 8. Enforcement
-
-1. Congress shall have the power to enforce and implement this Article through appropriate legislation.
-2. No internal rule or proceeding of either House, including the power to determine the rules of its proceedings under Article I, Section 5, shall be construed to permit evasion of the duties established by this Article.
-3. Judicial review shall be available to ensure compliance with this Amendment.
-
-### Section 9. Effective Date
-
-This Amendment shall take effect within two years of ratification, during which time Congress and the States shall establish the systems required for its execution.
-
-## Source Notes
-
-The original draft referenced the following materials:
-
-- *Federalist No. 10*
-- *Intraparty Conflict and the Separation of Powers*
-- Notes on ranked-choice and consensus models
-- True Democracy social post: "A Constitutional Amendment for the 21st Century..."
+This repository is a civic drafting project, not legal advice. Contributions are public and may be discussed, revised, accepted, rejected, or superseded as the draft develops.

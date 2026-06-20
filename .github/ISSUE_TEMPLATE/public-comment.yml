@@ -1,0 +1,28 @@
+name: Public comment
+description: Ask a question, raise a concern, or offer general feedback.
+title: "[Comment]: "
+labels: ["public comment"]
+body:
+  - type: textarea
+    id: comment
+    attributes:
+      label: Comment
+      description: What would you like readers or maintainers to consider?
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: Relevant section
+      description: Name the amendment section, file, or paragraph if applicable.
+      placeholder: "Example: Section 4, Determination of Binding Instruction"
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why it matters
+      description: Explain the civic, legal, practical, or historical reason this comment matters.
+  - type: textarea
+    id: links
+    attributes:
+      label: Sources or related discussion
+      description: Add links to Substack comments, articles, cases, scholarship, or other background.

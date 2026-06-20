@@ -1,0 +1,23 @@
+name: Process question
+description: Ask how to participate, open a pull request, connect Substack feedback, or use the repository.
+title: "[Process]: "
+labels: ["process"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What do you need help doing?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Commenting on the draft
+        - Suggesting amendment text
+        - Opening a pull request
+        - Connecting Substack discussion
+        - GitHub Pages or repository navigation
+        - Other

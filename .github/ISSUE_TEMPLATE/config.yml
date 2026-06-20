@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Read the contributing guide
+    url: https://github.com/ReggieCarey/The-28th-Amendment/blob/main/CONTRIBUTING.md
+    about: Start here for plain-language participation instructions.
