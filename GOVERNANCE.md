@@ -20,11 +20,11 @@ Changes should be evaluated for:
 
 ## Roles
 
-The repository maintainer may organize issues, review pull requests, and merge changes.
+Only maintainers can update the official draft. They review public feedback, record their reasons in the relevant issue, and link any accepted change.
 
-Public contributors may comment, suggest revisions, open issues, and submit pull requests.
+Public contributors may open issues and comment on them, including with specific proposed revisions. Public contributions do not grant write access to the draft.
 
-The Agora Project is the intended future mediator for structured deliberation and public revision. Until it is ready, GitHub issues and pull requests are the working process.
+The Agora Project is the intended future mediator for structured deliberation and public revision. Until it is ready, GitHub Issues is the public feedback channel.
 
 ## Major Changes
 
@@ -33,10 +33,9 @@ Major changes include:
 - Revising the core theory of constituent instruction.
 - Adding or removing constitutional sections.
 - Changing enforcement mechanisms.
-- Changing presidential election provisions.
 - Changing the relationship between this amendment and existing constitutional provisions.
 
-Major changes should normally begin as an issue before becoming a pull request.
+Major changes should begin as an issue for public review before a maintainer updates the draft.
 
 ## Transparency
 

@@ -2,7 +2,7 @@
 
 The True Democracy Amendment began as a public argument and draft text associated with [TrueDemocracy.substack.com](https://TrueDemocracy.substack.com).
 
-The project has been moved into this repository so the text can be reviewed, debated, revised, and preserved in public. GitHub gives the draft a visible history: every meaningful proposed change can be discussed in an issue, reviewed in a pull request, and traced through the repository's commit history.
+The project moved into this repository so readers can discuss the draft in GitHub Issues and trace accepted changes in the commit history. Maintainers update the draft.
 
 ## Source Materials
 
@@ -18,5 +18,7 @@ The original draft referenced:
 The basic thesis is that a true democracy requires more than periodic elections. It requires a structure in which every person's voice matters, constituent will can be expressed in a nuanced and verifiable way, and representatives cannot bury public instruction behind party gatekeeping or procedural control.
 
 ## Transition to Public Drafting
+
+Earlier drafts also proposed changes to presidential elections. That language remains in the revision history, but the current discussion draft focuses on constituent-directed representation in both chambers of Congress.
 
 At this stage, GitHub is the public drafting forum. The long-term ideal is for amendment changes to be mediated by The Agora Project, once that code base is ready to support deliberative review, suggestion ranking, and transparent public participation.

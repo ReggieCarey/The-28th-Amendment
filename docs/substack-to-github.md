@@ -10,13 +10,13 @@ GitHub is the durable drafting record.
 2. Identify the part of the amendment affected by the discussion.
 3. Open a GitHub issue summarizing the comment, concern, or proposed change.
 4. Link back to the Substack post or comment when possible.
-5. If exact language emerges, open a pull request against `AMENDMENT.md`.
-6. Continue discussion on the issue or pull request until the proposed change is accepted, revised, deferred, or rejected.
+5. If exact language emerges, paste it into the issue.
+6. Continue discussion in the issue. Maintainers record whether a change is accepted, revised, deferred, or rejected, and link any resulting update to the draft.
 
 ## Why This Helps
 
 - Substack keeps the public conversation accessible.
 - GitHub keeps the drafting history traceable.
 - Issues preserve reasoning even when no text change is made.
-- Pull requests show exactly what language would change.
+- Suggestions and resulting changes can be compared without needing to edit files.
 - The Agora Project can later build from a structured history of public suggestions.

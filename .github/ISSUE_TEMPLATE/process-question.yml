@@ -1,5 +1,5 @@
 name: Process question
-description: Ask how to participate, open a pull request, connect Substack feedback, or use the repository.
+description: Ask how to participate, connect Substack feedback, or use the repository.
 title: "[Process]: "
 labels: ["process"]
 body:
@@ -17,7 +17,6 @@ body:
       options:
         - Commenting on the draft
         - Suggesting amendment text
-        - Opening a pull request
         - Connecting Substack discussion
         - GitHub Pages or repository navigation
         - Other

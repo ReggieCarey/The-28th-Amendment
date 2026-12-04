@@ -11,6 +11,6 @@ This site is the public reading entry point for the True Democracy Amendment.
 
 ## Participate
 
-The working public draft lives on GitHub. Readers can comment through issues, suggest exact wording, or open pull requests.
+The working public draft lives on GitHub. Readers can [open or comment on an issue](https://github.com/ReggieCarey/The-28th-Amendment/issues), including to suggest exact wording. Maintainers make any changes to the draft.
 
 When feedback begins on Substack, the durable next step is to summarize it in a GitHub issue so the public drafting record remains connected to the amendment text.

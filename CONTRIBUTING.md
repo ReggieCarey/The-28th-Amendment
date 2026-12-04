@@ -13,17 +13,17 @@ Thank you for helping improve the True Democracy Amendment. You do not need to b
 
 ## Comment Without Editing Files
 
-Use the Issues tab when you want to discuss something without editing the text directly.
+GitHub Issues is the public feedback channel. You do not need to edit files, fork the repository, or open a pull request. Maintainers review the feedback and make any changes to the draft.
 
-1. Open a new issue.
-2. Choose the template that best fits your comment.
-3. Quote the section or sentence you are discussing.
-4. Explain the concern or opportunity.
-5. Suggest replacement language if you have it.
+1. Look through [existing issues](https://github.com/ReggieCarey/The-28th-Amendment/issues). If one already covers your point, sign in and comment there.
+2. Otherwise, sign in to GitHub and [open a new issue](https://github.com/ReggieCarey/The-28th-Amendment/issues/new/choose).
+3. Choose the template that best fits your comment.
+4. Quote the section or sentence you are discussing and explain your concern or suggestion.
+5. Add sources or replacement language if you have them. Do not include private information in public issues.
 
 ## Suggest a Text Change
 
-If you know the exact language you want changed, open an amendment suggestion issue or a pull request.
+If you know the exact language you want changed, choose **Amendment text suggestion** and paste your proposed wording into the issue.
 
 A strong text suggestion includes:
 
@@ -33,30 +33,20 @@ A strong text suggestion includes:
 - The reason for the change.
 - Any source, case, history, scholarship, or civic principle supporting it.
 
-## Open a Pull Request
-
-Pull requests are best for concrete edits to files.
-
-1. Fork the repository.
-2. Edit the relevant Markdown file.
-3. Keep each pull request focused on one idea.
-4. Explain the reason for the change.
-5. Link any related issue or Substack discussion.
-
 ## Substack to GitHub Workflow
 
 If feedback starts on Substack, bring the durable part of the discussion here:
 
 1. Summarize the Substack comment or essay.
-2. Open a GitHub issue with that summary.
+2. Post the summary in an existing issue or open a new one.
 3. Link back to the Substack discussion when possible.
-4. If the discussion leads to exact text, open a pull request.
-5. Keep final wording decisions visible in GitHub so the public draft history remains complete.
+4. If the discussion leads to exact text, put it in the issue.
+5. Maintainers record wording decisions in the issue and link any change to the draft.
 
 ## Style
 
 - Prefer clear, direct language.
 - Explain legal terms when possible.
 - Separate criticism of text from criticism of people.
-- Avoid bundling many unrelated changes into one issue or pull request.
+- Avoid bundling many unrelated changes into one issue.
 - Remember the goal: a public draft where every person's voice can be heard and evaluated on the merits.
